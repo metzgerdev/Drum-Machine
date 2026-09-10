@@ -174,6 +174,33 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "car-agent",
+    name: "Classic Car Sales Agent",
+    tagline: "Evidence-grounded sales agent with deterministic and LLM routing",
+    kind: "ai",
+    featured: true,
+    repo: `${GITHUB}/car-agent`,
+    stack: [
+      "Python",
+      "CrewAI",
+      "OpenRouter",
+      "FastAPI",
+      "Pydantic",
+      "React",
+      "TypeScript",
+      "assistant-ui",
+    ],
+    metrics: [
+      { label: "Inventory", value: "50 cars" },
+      { label: "Routing", value: "rules + LLM" },
+      { label: "Trace", value: "SSE stream" },
+      { label: "Tests", value: "96 + 9" },
+    ],
+    description: [
+      "I built a used-car sales agent for classic and modern-classic enthusiast sports cars. It combines typed inventory retrieval, exact vehicle lookup, service history, magazine reviews, and test-drive scheduling with CrewAI and OpenRouter. A FastAPI API and React chat UI expose streamed responses and an inspectable tool trace.",
+    ],
+  },
+  {
     slug: "sequencer",
     name: "Sequencer",
     tagline: "A TR-909 step sequencer with the audio engine kept out of React",

@@ -77,6 +77,7 @@ describe("App routes", () => {
     render(<App />);
 
     expect(await findView("Home")).toBeTruthy();
+    expect(screen.getByRole("link", { name: /Classic Car Sales Agent/i })).toBeTruthy();
   });
 
   test("renders the work index on the work route", async () => {
@@ -90,6 +91,7 @@ describe("App routes", () => {
     expect(
       within(nav).getByRole("link", { name: /^work$/i }).className,
     ).toContain("active");
+    expect(screen.getByRole("link", { name: /Classic Car Sales Agent/i })).toBeTruthy();
   });
 
   test("renders a case study on a work detail route", async () => {
