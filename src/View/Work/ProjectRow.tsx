@@ -30,14 +30,6 @@ function ProjectRow({ index, project }: ProjectRowProps) {
         </div>
       </div>
 
-      <dl className="project-metrics">
-        {project.metrics.slice(0, 4).map((metric) => (
-          <div className="metric" key={metric.label}>
-            <dt className="metric-label">{metric.label}</dt>
-            <dd className="metric-value">{metric.value}</dd>
-          </div>
-        ))}
-      </dl>
     </a>
   );
 }

@@ -49,17 +49,6 @@ function WorkDetail({ slug }: WorkDetailProps) {
           </div>
         </header>
 
-        {project.metrics.length > 0 ? (
-          <dl className="case-metrics">
-            {project.metrics.map((metric) => (
-              <div className="case-metric" key={metric.label}>
-                <dd className="case-metric-value">{metric.value}</dd>
-                <dt className="case-metric-label">{metric.label}</dt>
-              </div>
-            ))}
-          </dl>
-        ) : null}
-
         <div className="case-section">
           {project.description.map((paragraph) => (
             <p key={paragraph.slice(0, 40)}>{paragraph}</p>

@@ -99,6 +99,7 @@ describe("App routes", () => {
     render(<App />);
 
     expect(await findView("Midi GPT")).toBeTruthy();
+    expect(screen.queryByRole("term", { name: /Parameters/i })).toBeNull();
   });
 
   test("renders a not-found case study for an unknown slug", async () => {
